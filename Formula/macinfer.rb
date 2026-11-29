@@ -18,7 +18,7 @@ class Macinfer < Formula
   end
 
   test do
-    output = shell_output("#{bin}/macinfer --help")
+    output = shell_output("#{bin}/macinfer --help 2>&1")
     assert_match "MacInfer #{version}", output
     assert_path_exists share/"macinfer/engine.metallib"
   end
