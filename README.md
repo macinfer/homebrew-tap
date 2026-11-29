@@ -7,7 +7,7 @@ This repository holds Homebrew formulae for MacInfer on Apple silicon Macs.
 Run this command to install `macinfer`, `macinfer-repack`, and `engine.metallib`:
 
 ```bash
-brew install JonathanBerhe/tap/macinfer
+brew install macinfer/tap/macinfer
 ```
 
-MacInfer requires an Apple silicon Mac (M2 or later) running macOS 27 for Metal 4 GPU kernels. Read the [MacInfer README](https://github.com/JonathanBerhe/macinfer) for model downloads, repacking, and usage.
+MacInfer requires an Apple silicon Mac (M2 or later) running macOS 27 for Metal 4 GPU kernels. Read the [MacInfer README](https://github.com/macinfer/macinfer) for model downloads, repacking, and usage.
