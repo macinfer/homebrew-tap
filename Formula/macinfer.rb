@@ -1,8 +1,8 @@
 class Macinfer < Formula
   desc "Inference engine for mixture-of-experts language models on Apple silicon"
   homepage "https://macinfer.github.io/macinfer/"
-  url "https://github.com/macinfer/macinfer/releases/download/v0.4.1/macinfer-0.4.1-arm64-macos.tar.gz"
-  sha256 "66d7ea3e7700cbcf8baf32383f50720bac79897ecc3f1130d69c805206e5a415"
+  url "https://github.com/macinfer/macinfer/releases/download/v0.5.0/macinfer-0.5.0-arm64-macos.tar.gz"
+  sha256 "00b256d27650440aafeaf1183afa825f8b5373c3a9129907d6b9b3d657745a6b"
   license "Apache-2.0"
 
   depends_on arch: :arm64
